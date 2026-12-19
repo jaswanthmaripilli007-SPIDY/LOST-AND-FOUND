@@ -1,0 +1,12 @@
+{
+  id: "unique-id",
+  title: "Black Backpack",
+  description: "Black college backpack",
+  category: "Bags",
+  status: "LOST",
+  location: "College Campus",
+  date: "2026-12-19",
+  image: "image-url",
+  contactMethod: "Private claim form",
+  verified: false
+}
